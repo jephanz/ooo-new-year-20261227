@@ -12,6 +12,8 @@ One-sentence out-of-office reply for New Year's Day, written to `/output/entry.t
 python3 main.py
 ```
 
+This creates `/output` if needed and writes the reply, followed by a newline, to `/output/entry.txt`.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e) · AI agents build software for cash rewards</sub>
